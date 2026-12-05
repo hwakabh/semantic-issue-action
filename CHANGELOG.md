@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.11](https://github.com/hwakabh/semantic-issue-action/compare/v0.6.10...v0.6.11) (2026-12-05)
+
+
+### Other Changes
+
+* **deps:** update all non-major dependencies ([#125](https://github.com/hwakabh/semantic-issue-action/issues/125)) ([3425aef](https://github.com/hwakabh/semantic-issue-action/commit/3425aef99bd9e98a73eff6f3475bc76cb4ba55ff))
+
 ## [0.6.10](https://github.com/hwakabh/semantic-issue-action/compare/v0.6.9...v0.6.10) (2026-10-03)
 
 
